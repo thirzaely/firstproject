@@ -1,0 +1,112 @@
+* {padding: 0; margin: 0;}/*padding untuk semua elemen*/
+
+.container { /*ini container*/
+    width: 1200px; /*mengatur lebar elemen pada container*/
+    margin: auto; /*menambah jarakdi luar batas elemen*/
+    }
+
+body { /*ini body*/
+    background: #e8dff5; /*mengatur warna latar website*/
+    margin-top: 10px; /*menambah jarakdi luar batas elemen bagian atas*/
+    margin-bottom: 10px; /*menambah jarak di luar batas elemen bagian bawah*/
+    }
+
+h1 { /*css header 1 (Website Pertamaku)*/
+    font-family: Times New Roman; /*mengatur jenis text*/
+    font-size: 30px; /*mengatur ukuran text*/
+    color: red; /*mengatur warna text*/
+    height: 40px; /*tinggi elemen*/
+    background: white; /*mengatur warna latar*/
+    padding: 40px; /*menambah jarak di dalam elemen*/
+    text-align: center; /*menyelaraskan text di tengah*/
+    }
+
+/*css menu*/
+menu {
+    background: #AED6F1; /*mengatur warna latar*/
+    padding :15px; /*menambah jarak di dalam elemen*/
+    margin: auto; /*menambah jarak di luar batas elemen dengan otomatis*/
+    }
+menu a {
+    text-decoration: none; /*untuk dekorasi text*/
+    margin: 20px; /*menambah jarak di luar batas elemen*/
+    color : black; /*mengatur warna text*/
+    }
+
+/*css article*/
+article {/* css untuk article*/
+    overflow: hidden; /*menyembunyikan konten melebihi batas elemen*/
+    background: white; /*mengatur warna latar website*/
+    text-align: center; /*menyelaraskan text di tengah*/
+    padding-bottom: 45px; /*menambah jarak di dalam bagian bawah elemen*/
+    }
+article h3 {/* header (Lorem Ipsum) */
+    padding-top: 20px; /*menambah jarak di dalam elemen*/
+    color: black; /*mengatur warna text*/
+    text-align: center; /*menyelaraskan text di tengah*/
+    }
+article .kiri img {/* css untuk gambar di kelas kiri */
+    width: 350px; /*mengatur lebar elemen pada container*/
+    height: 250px; /*mengatur tinggi elemen pada container*/
+    margin: 20px; /*menambah jarak di luar batas elemen*/
+    float: left; /*meletakkan gambar pada sisi kiri*/
+    }
+article p {/*css isi paragraf*/
+    font-family: Times New Roman; /*mengatur jenis text*/
+    line-height: 1.5; /*mengatur tinggi baris*/
+    text-align: justify; /*meratakan paragraf ke kanan dan kiri*/
+    font-size: 18px; /*mengatur ukuran text*/
+    margin: 20px; /*menambah jarak di luar batas elemen*/
+    }
+article h2 {/*css header (What is Lorem Ipsum?) */
+    margin-top: 10px; /*menambah jarak di luar batas elemen bagian atas*/
+    margin-bottom: 35px; /*menambah jarak di luar batas elemen bagian bawah*/
+    padding: 10px; /*menambah jarak di dalam elemen*/
+    display: inline-block; /*akan berada dalam satu baris dengan elemen lain*/
+    font-family: Times New Roman; /*mengatur jenis text*/
+    font-size: 35px; /*mengatur ukuran text*/
+    color: #5B5F62; /*mengatur warna text*/
+    background: #AED6F1; /*mengatur warna latar website*/
+    text-align: center; /*menyelaraskan text di tengah*/
+    }
+article .bawah { /*css class bawah*/
+    margin-right: 80px; /*menambah jarak di luar batas elemen bagian kanan*/
+    margin-left: 80px; /*menambah jarak di luar batas elemen bagian kiri*/
+    padding: 20px; /*menambah jarak di dalam elemen*/
+    text-align: center; /*menyelaraskan text di tengah*/
+    font-size: 18px; /*mengatur ukuran text*/
+    background: #99ccff; /*mengatur warna latar website*/
+    }
+.akhir h3 { /*css header (Candi Prambanan)*/
+    font-style: italic; /*mengatur gaya text*/
+    font-family: Times New Roman; /*mengatur jenis text*/
+    text-align: center; /*menyelaraskan text di tengah*/
+    margin-top: 20px;  /*menambah jarak di luar batas elemen bagian atas*/
+    margin-bottom: 20px; /*menambah jarak di luar batas elemen bagian bawah*/
+    font-size: 30px; /*mengatur ukuran text*/
+    }
+.akhir img {/*css untuk gambar di class akhir*/
+    display: block; /*mengatur elemen agar tampil sebagai elemen blok*/
+    margin-left: auto; /*menambah jarak di luar batas elemen bagian kiri dengan otomatis*/
+    margin-right: auto; /*menambah jarak di luar batas elemen bagian kanan dengan otomatis*/
+    height: 300px; /*tinggi elemen*/
+    margin-bottom: 20px; /*menambah jarak di luar batas elemen bagian bawah*/
+    }
+.akhir h4 { /*css header (Ini adalah pelajaranku pada sesi-2 Web Development)*/
+    font-family: Times New Roman; /*mengatur jenis text*/
+    text-align: center; /*menyelaraskan text di tengah*/
+    padding : 15px; /*menambah jarak di dalam elemen*/
+    background: #ffffcc; /*mengatur warna latar website*/
+    color: black; /*mengatur warna text*/
+    margin-bottom: 15px; /*menambah jarak di luar batas elemen bagian bawah*/
+    }
+
+footer {
+    font-family: Times New Roman; /*mengatur jenis text*/
+    margin-right: 30px; /*menambah jarak di luar batas elemen bagian kanan*/
+    margin-left: 30px; /*menambah jarak di luar batas elemen bagian kiri*/
+    padding: 20px; /*menambah jarak di dalam elemen*/
+    text-align: center; /*menyelaraskan text di tengah*/
+    background: #FBB7C7; /*mengatur warna latar website*/
+    color: black; /*mengatur warna text*/
+    }
